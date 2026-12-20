@@ -16,7 +16,7 @@
   },
   "scripts": {
     "build": "rslib build",
-    "lint": "biome ci && knip",
+    "lint": "biome ci --error-on-warnings && knip",
     "test": "vitest --coverage"
   },
   "dependencies": {
